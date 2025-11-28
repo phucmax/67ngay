@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Kỷ niệm 67 ngày</title>
+  <link rel="stylesheet" href="styles.css">
+  <!-- font lãng mạn -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Great+Vibes&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- background -->
+  <div id="bg"></div>
+
+  <!-- floating hearts / confetti -->
+  <div id="hearts"></div>
+  <canvas id="confetti-canvas"></canvas>
+
+  <!-- main container with 2 views -->
+  <main id="app">
+    <!-- VIEW 1: Landing (kỷ niệm 67) -->
+    <section id="view-landing" class="view active">
+      <div class="center-card">
+        <div class="loader-wrap">
+          <svg class="circle-svg" viewBox="0 0 120 120">
+            <defs>
+              <linearGradient id="grad" x1="0" x2="1">
+                <stop offset="0%" stop-color="#ff9bb3"/>
+                <stop offset="100%" stop-color="#ff6fa3"/>
+              </linearGradient>
+            </defs>
+            <circle cx="60" cy="60" r="50" class="bg-ring"/>
+            <circle cx="60" cy="60" r="50" class="progress-ring" stroke="url(#grad)"/>
+          </svg>
+          <div class="loader-text">
+            <!-- SHOW anniversary number (not a countdown) -->
+            <div class="days" id="days-count">67</div>
+            <div class="label">Kỷ niệm ngày yêu</div>
+          </div>
+        </div>
+
+        <div class="note">kỷ niệm  67 ngày yêu </div>
+
+        <button id="cta-67" class="btn-3d hidden">Mở kỷ niệm</button>
+      </div>
+    </section>
+
+    <!-- VIEW 2: Celebration / letter -->
+    <section id="view-celebrate" class="view">
+      <div class="topbar">
+        <button id="back" class="mini">← Trở về</button>
+      </div>
+
+      <div class="celebrate-wrap">
+        <div class="music-area">
+          <button id="play-music" class="btn-3d">Bật nhạc</button>
+          <audio id="song" src="https://files.catbox.moe/xmg6uz.mp3 " preload="auto"></audio>
+        </div>
+
+        <div class="disc-wrap">
+          <img id="disc" src="https://files.catbox.moe/kdi86f.jpg " alt="Đĩa nhạc">
+        </div>
+
+        <div class="envelope-wrap">
+          <div class="envelope" id="envelope">
+            <img class="envelope-gif" src="https://files.catbox.moe/gh40yo.gif" alt="GIF" />
+            <h1>Kỷ niệm 67 ngày yêu nhau</h1>
+            <div class="letter" id="letter">
+              <!-- long heartfelt letter injected by JS -->
+            </div>
+            <div class="three-photos" id="three-photos">
+              <img src="https://files.catbox.moe/47cm8u.jpeg " alt="1">
+              <img src="https://files.catbox.moe/netfsr.jpeg " alt="2">
+              <img src="https://files.catbox.moe/xdssb5.jpeg " alt="3">
+            </div>
+          </div>
+        </div>
+
+        <div class="side-pics">
+          <img class="side left" src="https://files.catbox.moe/netfsr.jpeg " alt="left">
+          <img class="side right" src="https://files.catbox.moe/xdssb5.jpeg " alt="right">
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
